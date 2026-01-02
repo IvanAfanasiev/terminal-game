@@ -1,0 +1,15 @@
+bin/
+obj/
+
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+appsettings.json
+
+Thumbs.db
+Desktop.ini
+
+.vs/
+.idea/
